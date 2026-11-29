@@ -380,11 +380,6 @@ st.markdown(
             finansialmu dengan tujuh pilihan kegiatan. Hasilnya berupa rekomendasi yang bisa
             kamu pertimbangkan, bukan keputusan final.
         </p>
-        <div class="hero-badges">
-            <span class="hero-badge">⚡ 2–3 menit</span>
-            <span class="hero-badge">🎯 7 alternatif kegiatan</span>
-            <span class="hero-badge">🔍 Alasan rekomendasi transparan</span>
-        </div>
     </div>
     """,
     unsafe_allow_html=True,
@@ -409,7 +404,7 @@ if "in_ref_idr" not in st.session_state:
     st.session_state["in_ref_idr"] = core.format_ribuan(default_ref_idr)
 
 with st.sidebar:
-    st.markdown("## ⚙️ Pengaturan")
+    st.markdown("## Pengaturan")
     st.caption("Opsional. Kamu bisa langsung mengisi profil tanpa mengubah apa pun.")
 
     skip_sat_act = st.checkbox(
@@ -423,7 +418,7 @@ with st.sidebar:
         st.caption("Kolom SAT dan ACT akan muncul di bagian profil akademik.")
 
     st.divider()
-    st.markdown("### 💰 Acuan pendapatan")
+    st.markdown("### Acuan pendapatan")
     st.caption(
         "Dipakai untuk menilai kebutuhan finansial secara relatif, bukan sebagai nilai absolut."
     )
